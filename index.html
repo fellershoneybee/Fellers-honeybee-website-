@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#17130e">
+  <meta name="description" content="Feller’s Honeybee Seafood and Grill — seafood, comfort food, steak, chicken, shareables and sweet treats.">
+  <title>Feller’s Honeybee Seafood and Grill</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{--ink:#17130e;--cream:#fbf7ed;--paper:#fffdf8;--gold:#d9a83e;--honey:#f1c65e;--muted:#756b5c;--line:#eadfc8;--shadow:0 18px 55px rgba(39,27,8,.12)}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font-family:'DM Sans',sans-serif}a{color:inherit;text-decoration:none}button{font:inherit}.wrap{width:min(1160px,calc(100% - 40px));margin:auto}
+    .topbar{background:var(--ink);color:#f8e8c2;font-size:12px;letter-spacing:.12em;text-transform:uppercase;text-align:center;padding:10px 16px}
+    header{position:sticky;top:0;z-index:20;background:rgba(251,247,237,.94);backdrop-filter:blur(12px);border-bottom:1px solid rgba(217,168,62,.25)}.nav{height:78px;display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{display:flex;align-items:center;gap:10px}.bee{width:40px;height:40px;border-radius:50%;display:grid;place-items:center;background:#f6e4ad;font-size:23px}.brand-name{font-family:'Playfair Display',serif;font-size:21px;line-height:1.02}.brand-name em{color:#b77e19;font-style:italic}.brand-name small{display:block;font:600 9px 'DM Sans',sans-serif;letter-spacing:.2em;text-transform:uppercase;margin-top:5px}.links{display:flex;align-items:center;gap:28px;font-size:13px;font-weight:700}.links a:hover{color:#a66f10}.nav-cta,.btn{display:inline-flex;align-items:center;justify-content:center;border-radius:999px;background:var(--gold);color:#211809;padding:13px 21px;font-weight:700;font-size:13px;transition:.2s}.nav-cta:hover,.btn:hover{background:var(--honey);transform:translateY(-2px)}.menu-toggle{display:none;border:1px solid var(--line);background:var(--paper);border-radius:12px;padding:9px 12px;font-size:20px}
+    .hero{position:relative;overflow:hidden;background:var(--ink);color:white;min-height:570px;display:flex;align-items:center}.hero:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(18,14,9,.94),rgba(18,14,9,.74) 48%,rgba(18,14,9,.18)),url('assets/brand-cover.jpeg') center 45%/cover;opacity:.68}.hero:after{content:"";position:absolute;inset:0;opacity:.16;background-image:radial-gradient(#e6b94f 1px,transparent 1px);background-size:24px 24px;mask-image:linear-gradient(90deg,black,transparent 65%)}.hero-inner{position:relative;z-index:1;padding:90px 0;max-width:690px}.eyebrow{color:var(--honey);font-size:11px;font-weight:700;letter-spacing:.25em;text-transform:uppercase}.hero h1{font:600 clamp(46px,7vw,82px)/.99 'Playfair Display',serif;margin:20px 0}.hero h1 span{color:var(--honey);font-style:italic}.hero p{max-width:520px;color:#eee5d4;font-size:17px;line-height:1.75;margin:0 0 30px}.hero-actions{display:flex;gap:13px;flex-wrap:wrap}.btn-outline{border:1px solid rgba(255,255,255,.55);color:white;background:transparent}.btn-outline:hover{background:white;color:var(--ink)}.hero-note{margin-top:55px;color:#e7d8b8;font-size:11px;letter-spacing:.17em;text-transform:uppercase}
+    .intro{padding:82px 0 76px;text-align:center}.section-kicker{color:#a87316;text-transform:uppercase;letter-spacing:.22em;font-size:10px;font-weight:700}.intro h2,.section-head h2{font:600 clamp(34px,4vw,49px)/1.1 'Playfair Display',serif;margin:14px 0}.intro p{max-width:690px;margin:0 auto;color:var(--muted);line-height:1.8}.honey-rule{width:90px;height:3px;background:var(--gold);margin:24px auto;border-radius:3px}
+    .highlights{padding:0 0 85px}.highlight-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.highlight{background:var(--paper);border:1px solid var(--line);padding:27px;border-radius:18px;box-shadow:0 8px 24px rgba(50,35,10,.04)}.highlight .icon{font-size:26px}.highlight h3{font:600 22px 'Playfair Display',serif;margin:13px 0 7px}.highlight p{color:var(--muted);font-size:13px;line-height:1.65;margin:0}
+    .menu-section{background:#f1e8d7;padding:82px 0}.section-head{text-align:center;margin-bottom:34px}.section-head p{color:var(--muted);margin:10px 0 0}.menu-tabs{display:flex;justify-content:center;gap:9px;flex-wrap:wrap;margin-bottom:28px}.tab{border:1px solid #d9c69f;background:transparent;color:#55472e;border-radius:999px;padding:10px 17px;font-size:12px;font-weight:700;cursor:pointer}.tab.active,.tab:hover{background:var(--ink);color:#fff4d8;border-color:var(--ink)}.menu-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}.menu-card{background:var(--paper);border:1px solid #e6dac2;border-radius:16px;padding:25px 26px}.menu-card h3{font:600 24px 'Playfair Display',serif;margin:0 0 17px;display:flex;align-items:center;gap:10px}.menu-card h3:after{content:"";height:1px;background:var(--line);flex:1}.pizza-heading{display:flex;align-items:center;justify-content:space-between;gap:14px;margin-bottom:14px}.pizza-heading h3{flex:1;margin:0}.pizza-heading h3:after{display:none}.pizza-logo{width:min(190px,46%);height:116px;object-fit:contain;background:#050505;border:1px solid #3b1717;border-radius:10px;padding:5px;box-shadow:0 4px 16px rgba(110,15,15,.16)}.dish{padding:12px 0;border-top:1px solid #f0e8da}.dish:first-of-type{border-top:0}.dish-top{display:flex;justify-content:space-between;gap:15px;font-size:14px;font-weight:700}.price{white-space:nowrap;color:#9a6710}.dish p{font-size:12px;line-height:1.55;color:var(--muted);margin:5px 0 0}.menu-foot{font-size:11px;color:var(--muted);line-height:1.7;margin-top:13px}.hidden{display:none!important}
+    .feature{padding:85px 0;display:grid;grid-template-columns:1fr 1fr;gap:55px;align-items:center}.feature-art{min-height:400px;border-radius:22px;overflow:hidden;position:relative;background:linear-gradient(145deg,#e9c46b,#9d671d);box-shadow:var(--shadow)}.feature-art img{width:100%;height:100%;min-height:400px;object-fit:cover;display:block}.feature-copy h2{font:600 clamp(35px,4vw,48px)/1.1 'Playfair Display',serif;margin:14px 0}.feature-copy p{color:var(--muted);line-height:1.8}.feature-copy .btn{margin-top:12px}
+    .gallery{padding:70px 0;background:#201a11;color:white}.gallery .section-head p{color:#cfc2a8}.gallery-grid{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:14px}.gallery-grid img{width:100%;height:260px;object-fit:cover;border-radius:14px;border:1px solid rgba(255,255,255,.13)}
+    .contact{padding:82px 0}.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px}.contact-card{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:30px}.contact-card h3{font:600 25px 'Playfair Display',serif;margin:0 0 18px}.contact-row{padding:12px 0;border-top:1px solid var(--line);font-size:13px;line-height:1.6}.contact-row strong{display:block;margin-bottom:3px}.placeholder{color:#9b6c17;font-style:italic}.map-placeholder{min-height:260px;background:linear-gradient(135deg,#f0e2bf,#e4d0a4);border-radius:14px;display:grid;place-items:center;text-align:center;padding:24px;color:#5d4822}.map-placeholder span{font-size:34px}.map-placeholder p{max-width:260px;font-size:13px;line-height:1.6}
+    footer{background:#15110c;color:#e9dcc0;padding:32px 0}.footer-inner{display:flex;justify-content:space-between;gap:20px;align-items:center}.footer-brand{font:600 20px 'Playfair Display',serif}.footer-brand em{color:var(--honey)}footer p{font-size:11px;color:#a99b7e;margin:6px 0 0}.footer-links{display:flex;gap:18px;font-size:12px}
+    @media(max-width:800px){.links{display:none;position:absolute;top:78px;left:0;right:0;background:var(--cream);padding:20px;flex-direction:column;align-items:stretch;border-bottom:1px solid var(--line)}.links.open{display:flex}.links .nav-cta{text-align:center}.menu-toggle{display:block}.highlight-grid{grid-template-columns:1fr}.feature{grid-template-columns:1fr;gap:30px}.gallery-grid{grid-template-columns:1fr 1fr}.gallery-grid img:first-child{grid-column:span 2}.contact-grid{grid-template-columns:1fr}}
+    @media(max-width:560px){.wrap{width:min(100% - 28px,1160px)}.hero{min-height:530px}.hero-inner{padding:75px 0}.hero p{font-size:15px}.intro,.menu-section,.contact{padding:62px 0}.menu-grid{grid-template-columns:1fr}.menu-card{padding:22px 19px}.gallery-grid{grid-template-columns:1fr}.gallery-grid img:first-child{grid-column:auto}.gallery-grid img{height:230px}.footer-inner{align-items:flex-start;flex-direction:column}.feature-art,.feature-art img{min-height:300px}}
+  </style>
+</head>
+<body>
+  <div class="topbar">Good food · warm hospitality · a little honey in every visit</div>
+  <header><div class="wrap nav">
+    <a class="brand" href="#home" aria-label="Feller’s Honeybee home"><span class="bee">🐝</span><span class="brand-name">Feller’s <em>Honeybee</em><small>Seafood and Grill</small></span></a>
+    <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+    <nav class="links" aria-label="Main navigation"><a href="#home">Home</a><a href="#menu">Menu</a><a href="#story">Our Story</a><a href="#gallery">Gallery</a><a href="#contact">Contact</a><a class="nav-cta" href="#menu">Explore the Menu</a></nav>
+  </div></header>
+  <main>
+    <section class="hero" id="home"><div class="wrap"><div class="hero-inner">
+      <div class="eyebrow">Welcome to the hive</div>
+      <h1>Big flavor.<br><span>Sweet southern</span><br>hospitality.</h1>
+      <p>Come hungry for seafood favorites, hearty grill classics, shareable bites, and a little something sweet. There’s always room at our table.</p>
+      <div class="hero-actions"><a class="btn" href="#menu">View Our Menu&nbsp; →</a><a class="btn btn-outline" href="#contact">Find Us</a></div>
+      <div class="hero-note">Seafood · Grill · Family favorites</div>
+    </div></div></section>
+    <section class="intro"><div class="wrap"><div class="section-kicker">A little something special</div><h2>Welcome to Feller’s Honeybee</h2><div class="honey-rule"></div><p>From crispy seafood and honey-garlic favorites to tacos, steaks, and desserts, our menu brings together comfort-food favorites with flavors worth gathering for. Pull up a chair and make yourself at home.</p></div></section>
+    <section class="highlights"><div class="wrap highlight-grid">
+      <article class="highlight"><div class="icon">🍤</div><h3>Seafood favorites</h3><p>Low country boils, catfish, shrimp platters, crab cakes, and more from the sea.</p></article>
+      <article class="highlight"><div class="icon">🍯</div><h3>Honey-garlic goodness</h3><p>Try our signature honey-garlic flavors on wings, steak, and shrimp favorites.</p></article>
+      <article class="highlight"><div class="icon">🍰</div><h3>Save room for dessert</h3><p>Finish your meal with a sweet treat, from cheesecake to a cookie or brownie à la mode.</p></article>
+    </div></section>
+    <section class="menu-section" id="menu"><div class="wrap"><div class="section-head"><div class="section-kicker">Made to satisfy</div><h2>Take a look at the menu</h2><p>Browse the favorites from our printed menu. Prices shown as provided.</p></div>
+      <div class="menu-tabs" role="tablist" aria-label="Menu categories"><button class="tab active" data-filter="all">All favorites</button><button class="tab" data-filter="seafood">Seafood</button><button class="tab" data-filter="grill">Steak & chicken</button><button class="tab" data-filter="share">Shareables</button><button class="tab" data-filter="tacos">Tacos & rice</button><button class="tab" data-filter="kids">Kids & sweets</button></div>
+      <div class="menu-grid">
+        <article class="menu-card" data-category="seafood"><h3>Seafood</h3>
+          <div class="dish"><div class="dish-top"><span>Low Country Boils</span><span class="price">$12</span></div><p>Served with potatoes, corn, sausage & egg. Add shrimp +$2, crab +$7, or crab & shrimp +$17.</p></div>
+          <div class="dish"><div class="dish-top"><span>Fried Catfish</span><span class="price">$15</span></div><p>Served with a side. 2 bone-in fiddlers $17 / 2 boneless fillets.</p></div>
+          <div class="dish"><div class="dish-top"><span>Shrimp Platter</span><span class="price">$19</span></div><p>Fried, grilled, or coconut; served with lemon & cocktail sauce. Served with a side.</p></div>
+          <div class="dish"><div class="dish-top"><span>Crab Cake Duo</span><span class="price">$19</span></div><p>Two deep-fried crab cakes, drizzled with honey-garlic aioli. Served with a side.</p></div>
+          <div class="dish"><div class="dish-top"><span>Fried Catfish Sandwich</span><span class="price">$14</span></div><p>Lettuce, tomato, and housemade tartar sauce. Served with a side.</p></div>
+          <div class="dish"><div class="dish-top"><span>Honey Garlic Shrimp Po’ Boy</span><span class="price">$14</span></div><p>Lightly fried shrimp, lettuce, tomato & honey-garlic aioli on a warm roll.</p></div>
+          <div class="menu-foot">Extras: ½ lb shrimp $13 · ½ lb sausage $7 · additional crab leg $19 · eggs 2 for $3 or 4 for $4 · corn $4 · potatoes $5.</div>
+        </article>
+        <article class="menu-card" data-category="grill"><h3>Steak & chicken</h3>
+          <div class="dish"><div class="dish-top"><span>Deep Fried Wings Dinner</span><span class="price">$14</span></div><p>8 pieces tossed in your choice of honey garlic, honey BBQ, buffalo, lemon pepper, garlic parm, or plain. Served with a side.</p></div>
+          <div class="dish"><div class="dish-top"><span>Chicken Tenders Dinner</span><span class="price">$14</span></div><p>4 pieces of our famous chicken tenders, served with your choice of dipping sauce.</p></div>
+          <div class="dish"><div class="dish-top"><span>Breaded Chicken Sandwich</span><span class="price">$14</span></div><p>Topped with mayo, lettuce, and tomato.</p></div>
+          <div class="dish"><div class="dish-top"><span>Diced Grilled Chicken Sandwich</span><span class="price">$14</span></div><p>Diced grilled chicken topped with lettuce and tomato.</p></div>
+          <div class="dish"><div class="dish-top"><span>Honey Garlic Steak</span><span class="price">$24</span></div><p>10 oz seared ribeye with Feller’s honey-garlic sauce, served on a hot cast-iron skillet. Add shrimp (fried, grilled, or coconut) +$5.</p></div>
+        </article>
+        <article class="menu-card" data-category="tacos"><h3>Tacos & rice</h3>
+          <div class="dish"><div class="dish-top"><span>On the Beach</span></div><p>Bed of rice topped with cheese and your choice of protein: chicken $12 · shrimp $13 · Philly steak $14 · gator $16.</p></div>
+          <div class="dish"><div class="dish-top"><span>Soft Shell Tacos</span></div><p>Three soft shell tacos served with chips & salsa. Beef $12 · chicken $12 · shrimp $14.</p></div>
+          <div class="dish"><div class="dish-top"><span>Philly Cheesesteak</span><span class="price">$14</span></div><p>Seared shaved beef, grilled onions, cheese & mayo on a warm roll.</p></div>
+          <div class="dish"><div class="dish-top"><span>Cheeseburger</span><span class="price">$12</span></div><p>Lettuce, tomato & mayo. Feller’s Cheeseburger: add bacon and Honey BBQ +$2.</p></div>
+          <div class="menu-foot">Sides for $5: fries, corn on the cob, hushpuppies, corn nuggets, mac & cheese, creamy slaw, skillet potatoes, okra, baked potato.</div>
+        </article>
+        <article class="menu-card" data-category="share"><h3>Shareables & light bites</h3>
+          <div class="dish"><div class="dish-top"><span>Cheese Fries</span><span class="price">$10</span></div><p>Golden fries loaded with cheese, creamy honey-garlic aioli, and green onions. Add chicken +$3, shrimp +$4, steak +$4, or gator +$7.</p></div>
+          <div class="dish"><div class="dish-top"><span>Deep Fried Wings</span><span class="price">$10</span></div><p>6 bone-in pieces tossed in honey garlic, honey BBQ, buffalo, lemon pepper, garlic parm, or plain.</p></div>
+          <div class="dish"><div class="dish-top"><span>Fried Green Tomatoes</span><span class="price">$9</span></div><p>Served with ranch.</p></div>
+          <div class="dish"><div class="dish-top"><span>Mozzarella Cheese Sticks</span><span class="price">$9</span></div><p>Served with marinara.</p></div>
+          <div class="dish"><div class="dish-top"><span>Mini Corndogs</span><span class="price">$5</span></div><p>6 mini corndogs served with ketchup or mustard.</p></div>
+          <div class="dish"><div class="dish-top"><span>Corn Nuggets</span><span class="price">$5</span></div><p>Served with syrup.</p></div>
+          <div class="dish"><div class="dish-top"><span>Chicken Strips</span><span class="price">$7</span></div><p>3 crispy strips with honey garlic, honey BBQ, buffalo, lemon pepper, or garlic parm.</p></div>
+          <div class="dish"><div class="dish-top"><span>BBQ Glazed Meatloaf Dinner</span><span class="price">$16</span></div><p>Slow-cooked in house. Served with a side.</p></div>
+        </article>
+        <article class="menu-card" data-category="kids"><h3>Kids’ menu</h3>
+          <div class="dish"><div class="dish-top"><span>Kids’ meals</span><span class="price">$8 each</span></div><p>Mac & cheese · cheeseburger · mini pizza · fish fillet (grilled or fried) · chicken tenders · fish · mini corndogs.</p></div>
+          <div class="dish"><div class="dish-top"><span>Included with each meal</span></div><p>One side and a drink. Side choices shown: fries, corn on the cob, hush puppies, corn nuggets, mac & cheese, creamy slaw, skillet potatoes, or okra.</p></div>
+        </article>
+        <article class="menu-card" data-category="kids"><h3>Desserts</h3>
+          <div class="dish"><div class="dish-top"><span>Cookie à la mode</span><span class="price">$4</span></div></div>
+          <div class="dish"><div class="dish-top"><span>Brownie à la mode</span><span class="price">$5</span></div></div>
+          <div class="dish"><div class="dish-top"><span>Pie à la mode</span><span class="price">$6</span></div></div>
+          <div class="dish"><div class="dish-top"><span>Cheesecake</span><span class="price">$6</span></div></div>
+          <div class="dish"><div class="dish-top"><span>Chocolate Chip Marshmallow Cake</span><span class="price">$10</span></div></div>
+          <div class="menu-foot">Drinks listed on the menu: Coca-Cola, Diet Coke, Fanta, Mr Pibb, sweet tea, unsweet tea, Sprite, lemonade ($3). Coffee $1.</div>
+        </article>
+        <article class="menu-card" data-category="grill"><div class="pizza-heading"><h3>Una Pizza</h3><img class="pizza-logo" src="assets/una-pizza-logo.jpeg" alt="Haubstadt Una Pizza logo"></div>
+          <div class="dish"><div class="dish-top"><span>Pizza from our sister restaurant</span></div><p>Try Una Pizza, based in Haubstadt. Same great pizza, just not as far!</p></div>
+          <div class="dish"><div class="dish-top"><span>7-inch</span><span class="price">$8</span></div><p>Small.</p></div>
+          <div class="dish"><div class="dish-top"><span>10-inch</span><span class="price">$11</span></div><p>Medium.</p></div>
+          <div class="dish"><div class="dish-top"><span>14-inch</span><span class="price">$16</span></div><p>Large. Toppings: onions, pepperoni, sausage, beef, chicken, Philly steak, green peppers, mushrooms. Additional toppings: $0.75 / $1.00 / $1.75 by size.</p></div>
+        </article>
+      </div>
+      <p class="menu-foot" style="text-align:center;margin-top:22px">Menu and prices are transcribed from the supplied menu photos. Please confirm current availability and pricing with the restaurant.</p>
+    </div></section>
+    <section class="feature wrap" id="story"><div class="feature-art"><img src="assets/brand-cover.jpeg" alt="Feller’s Honeybee Seafood and Grill printed restaurant branding"></div><div class="feature-copy"><div class="section-kicker">The heart of the hive</div><h2>Good food brings us together.</h2><p>Feller’s Honeybee Seafood and Grill is a place for gathering around familiar favorites and trying something delicious. Whether you’re stopping in for a seafood dinner, sharing an appetizer, or bringing the family for a relaxed meal, we’re glad you’re here.</p><p>We’re building this page with the restaurant’s own branding and menu. More details about our story can be added here as you share them.</p><a class="btn" href="#menu">Find your favorite</a></div></section>
+    <section class="gallery" id="gallery"><div class="wrap"><div class="section-head"><div class="section-kicker">From our menu</div><h2>Something for every appetite</h2><p>Take a closer look at the menu and the Honeybee style.</p></div><div class="gallery-grid"><img src="assets/steak-chicken-menu.jpeg" alt="Feller’s Honeybee steak and chicken menu"><img src="assets/tacos-seafood-menu.jpeg" alt="Feller’s Honeybee tacos and seafood menu"><img src="assets/shareables-light-bites-menu.jpeg" alt="Feller’s Honeybee shareables and light bites menu"></div></div></section>
+    <section class="contact" id="contact"><div class="wrap"><div class="section-head"><div class="section-kicker">Come on in</div><h2>We’ll save you a seat.</h2><p>We’ll add your verified restaurant details here before launch.</p></div><div class="contact-grid"><div class="contact-card"><h3>Visit Feller’s Honeybee</h3><div class="contact-row"><strong>Address</strong><span class="placeholder">Add restaurant street address and city</span></div><div class="contact-row"><strong>Call</strong><span class="placeholder">Add restaurant phone number</span></div><div class="contact-row"><strong>Hours</strong><span class="placeholder">Add days and operating hours</span></div><div class="contact-row"><strong>Online ordering</strong><span class="placeholder">Ordering link coming soon</span></div></div><div class="contact-card"><div class="map-placeholder"><div><span>📍</span><h3>Find the Honeybee</h3><p>Restaurant map and directions will appear here once the address is confirmed.</p></div></div></div></div></div></section>
+  </main>
+  <footer><div class="wrap footer-inner"><div><div class="footer-brand">Feller’s <em>Honeybee</em> Seafood and Grill</div><p>Good food. Warm hospitality. Welcome to the hive.</p></div><div class="footer-links"><a href="#menu">Menu</a><a href="#story">Our Story</a><a href="#contact">Contact</a></div></div></footer>
+  <script>
+    const toggle=document.querySelector('.menu-toggle');const nav=document.querySelector('.links');toggle.addEventListener('click',()=>{const open=nav.classList.toggle('open');toggle.setAttribute('aria-expanded',String(open));toggle.textContent=open?'×':'☰'});
+    nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{nav.classList.remove('open');toggle.setAttribute('aria-expanded','false');toggle.textContent='☰'}));
+    document.querySelectorAll('.tab').forEach(tab=>tab.addEventListener('click',()=>{document.querySelectorAll('.tab').forEach(t=>t.classList.remove('active'));tab.classList.add('active');const filter=tab.dataset.filter;document.querySelectorAll('.menu-card').forEach(card=>card.classList.toggle('hidden',filter!=='all'&&card.dataset.category!==filter))}));
+  </script>
+</body>
+</html>
