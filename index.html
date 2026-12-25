@@ -30,6 +30,10 @@
 
 .grand-opening-banner{background:#ffc52c;color:#17130e;text-align:center;padding:24px 12px;font-size:clamp(20px,4.2vw,48px);font-weight:900;line-height:1.2;letter-spacing:.045em;border-bottom:3px solid #17130e;width:100%;}
 </style>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon-180.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Honeybee">
 </head>
 <body>
 <div class="grand-opening-banner" role="region" aria-label="Grand opening announcement">🐝 GRAND OPENING SOON! 🐝</div>
@@ -132,5 +136,6 @@
     nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{nav.classList.remove('open');toggle.setAttribute('aria-expanded','false');toggle.textContent='☰'}));
     document.querySelectorAll('.tab').forEach(tab=>tab.addEventListener('click',()=>{document.querySelectorAll('.tab').forEach(t=>t.classList.remove('active'));tab.classList.add('active');const filter=tab.dataset.filter;document.querySelectorAll('.menu-card').forEach(card=>card.classList.toggle('hidden',filter!=='all'&&card.dataset.category!==filter))}));
   </script>
+<section id="install-app" style="text-align:center;padding:24px 16px;background:#f1c65e;color:#17130e"><strong style="font-size:22px">Get the Honeybee app</strong><p style="margin:8px 0">Keep our menu and contact details on your home screen.</p><button id="install-button" type="button" style="padding:12px 22px;background:#17130e;color:white;border:0;border-radius:8px;cursor:pointer">Install app</button><p id="install-help" hidden>On iPhone, open in Safari, tap Share, then Add to Home Screen. On Android, open in Chrome and use its menu to install or add to home screen.</p></section><script>let honeybeePrompt; const installButton=document.getElementById('install-button'); window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();honeybeePrompt=e;}); installButton.addEventListener('click',async()=>{if(honeybeePrompt){await honeybeePrompt.prompt();honeybeePrompt=null;}else{document.getElementById('install-help').hidden=false;}}); if(window.matchMedia('(display-mode: standalone)').matches||navigator.standalone)document.getElementById('install-app').hidden=true; window.addEventListener('appinstalled',()=>document.getElementById('install-app').hidden=true); if('serviceWorker' in navigator)window.addEventListener('load',()=>navigator.serviceWorker.register('./sw.js').catch(console.error));</script>
 </body>
 </html>
